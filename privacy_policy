@@ -1,1 +1,46 @@
+Privacy Policy for PDF Toolkit
+Effective Date: December 18, 2026
 
+Application: PDF Toolkit (Android)
+
+Developer: Osama Ahmed Omer
+
+1. Overview
+PDF Toolkit is an offline Android application designed for reading, writing, generating, rendering, splitting, merging, rotating, reordering, watermarking, filling forms, compressing, unlocking, redacting, and extracting text/tables from PDF files. The app does not request the INTERNET permission: all PDF processing runs locally on your device, and your documents are never uploaded to developer servers.
+
+2. Information We Do Not Collect
+Because the application operates strictly offline without network access:
+
+We do not collect, transmit, sell, rent, or share your PDF files, extracted text, tables, form inputs, or OCR outputs.
+
+We do not collect account credentials, advertising IDs, precise location data, or behavioral analytics through our app code.
+
+Cloud backup of app data is disabled at the manifest level (android:allowBackup="false").
+
+3. On-Device Data & Permissions
+The app interacts with local files and Android system components only to fulfill actions you initiate:
+
+Document & File Access (SAF / Intents): Files opened via "Open with" (ACTION_VIEW), shared into the app (ACTION_SEND), or selected via system pickers are processed locally. Temporary or output files exposed for sharing use a restricted FileProvider authority (${applicationId}.files).
+
+Bundled Fonts & OCR Models: Typography (NotoSans-Regular.ttf, NotoSansArabic-Regular.ttf) and optional Tesseract OCR language packs (eng.traineddata, ara.traineddata) are stored locally inside app assets.
+
+Background/Foreground Processing (FOREGROUND_SERVICE, FOREGROUND_SERVICE_DATA_SYNC): Used solely to keep user-initiated local WorkManager tasks (such as heavy compression, rendering, or OCR) running reliably.
+
+Notifications (POST_NOTIFICATIONS): Used only to display progress or completion status for local tasks.
+
+4. Rasterization & Sensitive Content Notice
+Compression and redaction rasterize pages into image-only output. Always inspect redacted documents before sharing to confirm sensitive regions are properly removed.
+
+Because no external cloud service is used, document retention and deletion on your device remain under your control.
+
+5. Google Play Store & Third-Party Platform Data
+If you download, test, or subscribe to PDF Toolkit through Google Play (for example, via closed testing or in-app subscriptions), Google Play may independently process billing, licensing, crash/ANR diagnostics, or store-listing telemetry under Google’s own privacy terms. This app’s manifest does not embed network SDKs for developer-side tracking.
+
+6. Children’s Privacy
+PDF Toolkit is a general-purpose document utility and does not knowingly collect personal information from children.
+
+7. Changes to This Policy
+If future versions add online features, analytics, or new permissions, this policy will be updated prior to release and aligned with your Google Play Console Data Safety declaration.
+
+8. Contact
+For privacy questions regarding PDF Toolkit, contact omer.osama@gmail.com 
